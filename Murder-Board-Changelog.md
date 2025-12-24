@@ -4,6 +4,10 @@
 
 ## 1.3.0 - 2025.12.23
 
+### Changed Stuff- IMPORTANT!
+
+- Moved board storage from Scenes to World. This allows you to see all of your boards regardless of which scene you're on. An automatic migration will happen the first time you load a world with this version installed. You can see the details and results in the dev console (F12).
+
 ### New Stuff
 
 - Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
@@ -13,10 +17,6 @@
 - Ctrl+D - Duplicate selected items
 - Ctrl+G - Toggle group/ungroup selected items
 - G - Toggle group border visualization
-
-### Changed Stuff
-
-- Moved board storage from Scenes to World. This allows you to see all of your boards regardless of which scene you're on. An automatic migration will happen the first time you load a world with this version installed. You can see the details and results in the dev console (F12).
 
 ### Technical Improvements
 
