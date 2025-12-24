@@ -1,14 +1,19 @@
 # Murder Board Changelog
 
+***
+
 ## v1.3.0 - Groupwork - 2025.12..23
 ### New Stuff
-
-- Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
+Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
 #### New Keyboard Shortcuts:
 Ctrl+C - Create connections between selected items
+
 Ctrl+D - Duplicate selected items
+
 Ctrl+G - Toggle group/ungroup selected items
+
 G - Toggle group border visualization
+
 Delete - Remove selected items
 Esc - Close menus/dialogs
 Middle-Click + Drag - Pan canvas
