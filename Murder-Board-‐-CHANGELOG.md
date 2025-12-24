@@ -1,5 +1,30 @@
 # Murder Board Changelog
 
+## v1.3.0 - Groupwork
+
+### New Stuff
+Application Structure Refactoring - Improved code organization and maintainability
+Board Storage Migration - Boards now stored at world level instead of scene flags for better persistence and multi-scene workflow
+#### Groups! 
+Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
+#### New Keyboard Shortcuts:
+Ctrl+C - Create connections between selected items
+Ctrl+D - Duplicate selected items
+Ctrl+G - Toggle group/ungroup selected items
+G - Toggle group border visualization
+Delete - Remove selected items
+Esc - Close menus/dialogs
+Middle-Click + Drag - Pan canvas
+Scroll - Zoom in/out
+Right-Click - Context menu
+
+### Changed Stuff
+Moved board storage from Scenes to World. This allows you to see all of your boards regardless of which scene you're on. An automatic migration will happen the first time you load a world with this version installed. You can see the details and results in the dev console (F12).
+
+### Technical Improvements
+Canvas renderer enhancements for group border rendering
+Dialog system improvements with better font integration
+Enhanced error handling and logging
 
 ## 1.2.1 - 2025-12-14
 
