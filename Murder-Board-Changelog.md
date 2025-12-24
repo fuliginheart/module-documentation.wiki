@@ -4,7 +4,7 @@
 
 ## 1.3.0 - 2025.12.23
 
-### Changed Stuff - IMPORTANT!
+### Changed Stuff **IMPORTANT!**
 
 - Moved board storage from Scenes to World. This allows you to see all of your boards regardless of which scene you're on. An automatic migration will happen the first time you load a world with this version installed. You can see the details and results in the dev console (F12).
 
