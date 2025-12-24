@@ -1,7 +1,6 @@
 # Murder Board Changelog
 
-## v1.3.0 - Groupwork
-
+## v1.3.0 - Groupwork - 2025.12..23
 ### New Stuff
 Application Structure Refactoring - Improved code organization and maintainability
 Board Storage Migration - Boards now stored at world level instead of scene flags for better persistence and multi-scene workflow
@@ -26,7 +25,7 @@ Canvas renderer enhancements for group border rendering
 Dialog system improvements with better font integration
 Enhanced error handling and logging
 
-## 1.2.1 - 2025-12-14
+## 1.2.1 - 2025.12.14
 
 ### Fixed
 
@@ -36,7 +35,7 @@ Enhanced error handling and logging
 
 - Removed delete confirmaiton dialoge when deletign items from the board.
 
-## 1.2.0 - 2025-12-14
+## 1.2.0 - 2025.12.14
 
 ### Added Features
 
@@ -117,6 +116,6 @@ Enhanced error handling and logging
 - Fixed "Please provide an image URL" error when dragging scenes without images
 
 
-## 1.0.0 - 2025-12-3
+## 1.0.0 - 2025.12.3
 
 ### Initial Release
