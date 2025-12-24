@@ -11,6 +11,7 @@
 ### New Stuff
 
 - Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
+- Font selection dropdown added to all relevant Item context menus.
 
 #### New Keyboard Shortcuts:
 - Ctrl+C - Create connections between selected items
@@ -19,9 +20,8 @@
 - G - Toggle group border visualization
 
 ### Technical Improvements
-
+- Fixed (hopefully) canvas artifact issue on certain setups.
 - Canvas renderer enhancements for group border rendering
-- Dialog system improvements with better font integration
 - Enhanced error handling and logging
 
 ## 1.2.1 - 2025.12.14
