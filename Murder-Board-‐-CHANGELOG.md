@@ -2,10 +2,8 @@
 
 ## v1.3.0 - Groupwork - 2025.12..23
 ### New Stuff
-Application Structure Refactoring - Improved code organization and maintainability
-Board Storage Migration - Boards now stored at world level instead of scene flags for better persistence and multi-scene workflow
-#### Groups! 
-Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
+
+- Groups are now in Murder Board! Select a bunch of stuff and use the context menu option to Group them. Or use one of the new shortcuts (see below).
 #### New Keyboard Shortcuts:
 Ctrl+C - Create connections between selected items
 Ctrl+D - Duplicate selected items
