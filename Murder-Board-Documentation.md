@@ -21,7 +21,7 @@ After clicking this icon you will be able to fully access the Murder Board canva
 
 ## Features
 ### Boards
-In order to add images and customize the canvas you must first create a board. You can have multiple boards with their own configurations and set of uploads at the same time. Players can also be on separate boards of their own choosing. By default a board is first created with a blank background image and nothing on it. The Center View button will center your canvas view on the center, Show Center is a toggle that activates an overlay showing where the center is, and Fullscreen makes the canvas into a Fullscreen.
+In order to add images and customize the canvas you must first create a board. You can have multiple boards with their own configurations and set of items at the same time. Players can also be on separate boards of their own choosing. By default a board is first created with a blank background image and nothing on it. The Center View button will center your canvas view on the center, Show Center is a toggle that activates an overlay showing where the center is, and Fullscreen makes the canvas into a Fullscreen.
 
 If you wish to configure the scale, background image, and default settings of a board, you must access board settings by clicking the gear icon at the top of the tab. 
 
@@ -42,7 +42,7 @@ When you right-click the Canvas a pop-up will show allowing you to add the item 
 * Text
 * Images
 * Documents
-## Fonts
+### Fonts
 Most of these items will have text related to them, and by default Murder Board pulls directly from Foundry and your custom fonts.
 ### Connections
 Any item can be **Connected** with each-other by either dragging one into the other or using Ctrl+C on the selected items. You can edit them by right-clicking the connection. Currently you can add a label to them, change their color, or change their size. Every item can be altered to accept or reject connections.
