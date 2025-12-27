@@ -12,7 +12,7 @@ Murder Board is a module used to heighten the immersion for investigation-type g
 </table>
 
 Currently, Murder Board can only be installed if you are a subscriber at the supporter tier and does NOT have an active manifest link, so you must install and update it manually via the download on the Patreon. The steps to install the module are provided in the [post itself.](https://www.patreon.com/cw/FuliginHeart)
-### First Steps
+### Accessing
 In order to access the Murder Board, you must enable it like any other module and then appearing on the main (left) sidebar will have a new icon: 
  
 <img width="80" height="72" alt="image-removebg-preview (2)" src="https://github.com/user-attachments/assets/4993a5d3-97fb-41b1-959c-d5608bcaf691" />
