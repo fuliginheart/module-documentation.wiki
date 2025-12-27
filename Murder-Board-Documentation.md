@@ -46,6 +46,7 @@ When you right-click the Canvas a pop-up will show allowing you to add the item 
 Most of these items will have text related to them, and by default Murder Board pulls directly from Foundry and your custom fonts.
 ### Connections
 Any item can be **Connected** with each-other by either dragging one into the other or using Ctrl+C on the selected items. You can edit them by right-clicking the connection. Currently you can add a label to them, change their color, or change their size. Every item can be altered to accept or reject connections. 
+
 <img width="414" height="158" alt="image" src="https://github.com/user-attachments/assets/f03f7056-99df-46b8-bb9c-b0706408c68d" />
 
 ### Sticky Notes
@@ -54,6 +55,7 @@ Sticky Notes provided a seamless way for you to have immersive text on the board
 * Change the text color.
 * Change the font.
 * Enable a drop-shadow or not.
+
 <img width="320" height="316" alt="image" src="https://github.com/user-attachments/assets/6719e2e2-6a23-4481-945a-57354ab53b96" />
 
 ### Text
@@ -63,6 +65,7 @@ You may:
 * Change the text color.
 * Change the font.
 * Enable a drop-shadow or not.
+
 <img width="314" height="316" alt="image" src="https://github.com/user-attachments/assets/2305e18a-0392-44c1-b6b5-6d509701d7de" />
 
 ### Images
@@ -71,6 +74,7 @@ Images are a versatile item that allows you to upload any kind of image you want
 * Change the border color, or make it have none.
 * Change the type of fastener. This will change how the image looks like it is attached to the board.
 * Enable a drop-shadow or not.
+
 <img width="317" height="285" alt="image" src="https://github.com/user-attachments/assets/53fdbf10-562c-4cef-a30d-608f9a667aff" />
 
 ### Documents
@@ -83,6 +87,7 @@ Documents, similar to Sticky Notes, create a custom immersive image with a text-
 * Enable a drop-shadow or not.
 * Change the effect of the document. This will make it look as if the document were crumpled, torn, or burned.
 * Change the document's font.
+
 <img width="322" height="426" alt="image" src="https://github.com/user-attachments/assets/e6787c96-b879-49d2-bc6b-41c81ea42cec" />
 
 ## Layering
