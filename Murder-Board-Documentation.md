@@ -69,7 +69,7 @@ You may:
 <img width="314" height="316" alt="image" src="https://github.com/user-attachments/assets/2305e18a-0392-44c1-b6b5-6d509701d7de" />
 
 ### Images
-Images are a versatile item that allows you to upload any kind of image you want to the board. Players can add their own images by pasting their own image URL or drag-and-dropping. You can also drag-and-drop actor **Images will be automatically uploaded** to a new folder called `murder-board-uploads` in your Foundry User Data. You may:
+Images are a versatile item that allows you to upload any kind of image you want to the board. Players can add their own images by pasting their own image URL or drag-and-dropping. **Images will be automatically uploaded** to a new folder called `murder-board-uploads` in your Foundry User Data. You may:
 * Change the image size. A special type of size is: **Polaroid**. This will make the smallest possible image with a custom polaroid background configured for it.
 * Change the border color, or make it have none.
 * Change the type of fastener. This will change how the image looks like it is attached to the board.
