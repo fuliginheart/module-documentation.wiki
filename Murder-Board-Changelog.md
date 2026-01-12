@@ -27,6 +27,7 @@
 
 ### UI/UX Improvements
 
+- Right-click and drag to pan the Murder board. This is consistent with Foundry scene defaults. 
 - Replaced custom inline editing with ApplicationV2 dialog system for consistent form styling
 - Unified creation flow for all item types (Documents now show dialog before creation)
 - Font dropdown in context menus now full-width for better visibility
