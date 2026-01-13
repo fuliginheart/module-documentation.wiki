@@ -51,7 +51,7 @@ Any item can be **Connected** with each-other by either dragging one into the ot
 <img width="319" height="168" alt="image" src="https://github.com/user-attachments/assets/6b4fca69-69b0-46b4-8c64-4f86c9e4439a" />
 
 ### Resizing and Rotating
-Any item on the board can be resized and rotated. Both are accessible by clicking on the item and using the red corner-arrows to resize and change the shape of the item, while the green circular icon above is used to rotate. You can also rotate items by clicking over an item and using CTRL + SCROLL-WHEEL. 
+Any item on the board can be resized and rotated. Both are accessible by clicking on the item and using the red corner-arrows to resize the item, while the green circular icon above is used to rotate the item. You can also rotate items by clicking over an item and using CTRL + SCROLL-WHEEL. 
 
 <img width="334" height="263" alt="image" src="https://github.com/user-attachments/assets/25c2f422-71f5-4a10-a982-8df3990e9107" />
 
