@@ -34,7 +34,7 @@ In board settings, you can:
 * Change the background image to anything of your choosing, it will be layered over your chosen canvas color and stretch to your chosen background scale.
 * Change the background scale, this will make the background image larger or smaller, conversely making the canvas items smaller or larger.
 * Change the default Connection color, as well as change the default Connection size.
-* Alter player's permissions to edit/view the canvas, or allow all players to edit/view the canvas.
+* Alter player's permissions to edit/view the canvas, or allow all players to edit/view the canvas. (If you would like players to be able to add images to the board you but give them proper permissions in Foundry settings)
 * Change the default font color, as well as the default font size.
 
 ### Canvas
