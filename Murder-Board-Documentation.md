@@ -43,10 +43,14 @@ Right-click and drag to pan the Murder Board canvas. When you right-click the Ca
 * Text
 * Images
 * Documents
+
 ### Fonts
 Most of these items will have text related to them, and by default Murder Board pulls directly from Foundry and your custom fonts. All default font settings can be configured in Board Settings.
+
 ### Connections
 Any item can be **Connected** with each-other by either dragging one into the other or using Ctrl+C on the selected items. You can edit them by right-clicking the connection. Currently you can add a label to them, change their color, or change their size. Every item can be altered to accept or reject connections by the chain-link button in the bottom left of every item. Connection Labels exist as full editable text, they can be repositioned, styled, and sized just as any text item.
+
+Items can be set to accept or reject connections. This is to aid in layering objects on top of one another without creating a connection. In order for a connection to be established, both items must be set to Accept Connections.
 
 <img width="319" height="168" alt="image" src="https://github.com/user-attachments/assets/6b4fca69-69b0-46b4-8c64-4f86c9e4439a" />
 
