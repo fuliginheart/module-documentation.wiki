@@ -1,6 +1,17 @@
 # Murder Board Changelog
 
 ***
+## 1.6.0 - 2026.01.12
+
+### Major Features
+
+- GM can now hide and reveal any Item on the board. Connections to and from hidden Items are also hidden until revealed.
+- GMs and Players can now Lock Items, preventing them from being rotated, moved, resized, etc..
+- Connections can now be shown above or below Items via a per-board setting.
+
+## Bug Fixe
+
+- Prevented delete events from propagating to Foundry scenes from Murder Board.
 
 ## 1.5.0 - 2026.01.12
 
