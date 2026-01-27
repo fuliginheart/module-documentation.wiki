@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 - 2026-01-27
+
+### Fixed
+- Numerous Quality of Life improvements to UI/UX
+- Unified theming.
+- Warden HUD tabs now reposition top/bottom based on position just like Player Hud tabs.
+
 ## 1.2.0 - 2025-12-24
 
 ### Added
