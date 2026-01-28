@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.5 - 2026-01-28
+
+### Added
+- Gear Tab:
+  - Weapons now show base damage and AP for weapons.
+  - Right-click to toggle weapon Lethality if available.
+  - Left-click now rolls skill check + damage roll on success OR skill check / lethality based on weapon toggle state. 
+  - Armor now shows AR.
+  - Toggle Gear equipped state with right-click.
+
+### Fixed
+- Weapons now roll proper damage
+
+
 ## 1.3.0 - 2026-01-27
 
 ### Fixed
