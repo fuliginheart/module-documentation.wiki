@@ -36,6 +36,7 @@ In board settings, you can:
 * Change the default Connection color, as well as change the default Connection size.
 * Alter player's permissions to edit/view the canvas, or allow all players to edit/view the canvas. (If you would like players to be able to add images to the board you must give them proper permissions in Foundry settings)
 * Change the default font color, as well as the default font size.
+* Choose to render Connections above Items. This will make connections appear as drawn above Items, rather than the default below. 
 
 ### Canvas
 Right-click and drag to pan the Murder Board canvas. When you right-click the Canvas a pop-up will show allowing you to add the item of your choice. All items when uploaded then can be edited by right-clicking on them. All uploads, rotations, sizing, etc, will persist across sessions with no need for a 'save' function. Murder Board currently supports 4 types of uploads:
@@ -66,7 +67,7 @@ Sticky Notes provided a seamless way for you to have immersive text on the board
 * Change the font.
 * Enable a drop-shadow or not.
 
-<img width="317" height="307" alt="image" src="https://github.com/user-attachments/assets/52f4aa63-f9da-478a-a202-f39a693cbd9e" />
+<img width="319" height="311" alt="Screenshot 2026-02-01 015630" src="https://github.com/user-attachments/assets/2237ada4-bdc7-4d74-a639-6c3b181fcdcc" />
 
 ### Text
 Text, unlike Sticky Notes allows you to simply place text onto the Board without any image or other item attached to it. Text items do not accept connections by default so they can easily positioned near and over other items.
@@ -75,7 +76,8 @@ You may:
 * Change the font.
 * Enable a drop-shadow or not.
 
-<img width="313" height="263" alt="image" src="https://github.com/user-attachments/assets/fe80e1e9-3c25-4b1d-a4cf-f1d21b34a42e" />
+<img width="320" height="262" alt="Screenshot 2026-02-01 015751" src="https://github.com/user-attachments/assets/2784f5ea-6343-4e1b-a8dc-5ac692b06949" />
+
 
 ### Images
 Images are a versatile item that allows you to upload any kind of image you want to the board. Players can add their own images by pasting their own image URL or drag-and-dropping. **Images will be automatically uploaded** to a new folder called `murder-board-uploads` in your Foundry User Data. You may:
@@ -83,7 +85,8 @@ Images are a versatile item that allows you to upload any kind of image you want
 * Change the type of fastener. This will change how the image looks like it is attached to the board.
 * Enable a drop-shadow or not.
 
-<img width="262" height="246" alt="image" src="https://github.com/user-attachments/assets/15ff3d57-2e89-49e1-97be-6e450264eef9" />
+<img width="318" height="247" alt="Screenshot 2026-02-01 015616" src="https://github.com/user-attachments/assets/ba8f40fb-3d0f-49a2-86b7-fd1275f82403" />
+
 
 ### Documents
 Documents, similar to Sticky Notes, create a custom immersive image with a text-overlay. You may:
@@ -95,12 +98,24 @@ Documents, similar to Sticky Notes, create a custom immersive image with a text-
 * Change the effect of the document. This will make it look as if the document were crumpled, torn, or burned.
 * Change the document's font.
 
-<img width="323" height="380" alt="image" src="https://github.com/user-attachments/assets/8a9b0ac5-3850-474a-8615-b9637da273a3" />
+<img width="320" height="378" alt="Screenshot 2026-02-01 015728" src="https://github.com/user-attachments/assets/87c26ef5-4735-475a-a70d-7e769159280e" />
+
 
 ## Layering
 Murder Board supports a z-index similar to Foundry's default canvas. The UI for it will appear on every item on the canvas, and it allows you to layer items below or above relatively. Items in the front will display above items below, meaning higher numbers take priority. Using the arrow buttons will allow you to quickly bring items to the front or back. Make sure when layering that the items you are layering are rejecting Connections.
 
 <img width="321" height="33" alt="image" src="https://github.com/user-attachments/assets/a65f88c3-461d-4520-8475-478203338685" />
+
+## Hiding
+Every Item on the Board is able to be hidden by the GM. This is done by clicking the Eye icon in the bottom-left of the item's edit panel. Connections to and from hidden Items are also hidden until revealed. 
+
+<img width="37" height="29" alt="image" src="https://github.com/user-attachments/assets/6de08c95-0149-4370-8b16-d8b39533a016" />
+ 
+## Locking
+Every Item on the Board can be Locked by both the GM and Players. This is done by pressing the Lock icon in the bottom-left of the item's edit panel. This will prevent the Item from being rotated, moved, resized, etc.
+
+<img width="33" height="30" alt="image" src="https://github.com/user-attachments/assets/c84cd655-7ff6-4576-8976-1cf0db10b3f7" />
+
 
 ## Groups
 Groups are a useful function that allows you to quickly move or alter the z-index of a chosen group of items on the canvas. In order to group a set of items you must select multiple of them and right-click the item and click 'Group'. This will then allow you to move them around together or bring them to the front or back on the z-index. 
