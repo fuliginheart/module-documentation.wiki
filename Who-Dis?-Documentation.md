@@ -51,7 +51,7 @@ Messaging provides a seamless way for you and your players to Whisper each other
 
 
 ### Calling
-Calling provides an immersive calling interface to your players. When someone is called it gives them a popup showing Answer or Decline, and after answering the popup is removed. You can send .mp3s as 'voicemails' using this too. Players can also send .mp3s using this function, but they must have file-browser permission in order to do so or use a URL link. Voicemails can be any kind of sound clip you want. Note that pager devices won't support calling, but they can receive voicemails. Currently you can:
+Calling provides an immersive calling interface to your players. When someone is called it gives them a popup showing Answer or Decline, and after answering the popup is removed. You can send .mp3s as 'voicemails' using this too. Players can also send .mp3s using this function, but they must have file-browser permission in order to do so or they may use a URL link. Voicemails can be any kind of sound clip you want. Note that pager devices won't support calling, but they can receive voicemails. Currently you can:
 * Optionally add a voicemail. If disabled it will send a normal call. An .mp3 be sent with a URL link or via the file-browser.
 * If you're the GM you can change what Actor you send messages as.
 * Choose which and how many players your calls are directed to.
