@@ -80,6 +80,7 @@ Calling provides an immersive calling interface to your players. When someone is
     <td align="center"><em>Voicemail</em></td>
     <td align="center"><em>Calling</em></td>
     <td align="center"><em>Interface</em></td>
+    <td align="center"><em>Custom Caller</em></td>
   </tr>
 </table>
 
