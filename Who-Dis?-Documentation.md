@@ -13,9 +13,9 @@ Who Dis? is a module used to immersively message or call your players and allow 
 
 Currently, Who Dis? can only be installed if you are a subscriber at the supporter tier and it does NOT have an active manifest link, so you must install and update it manually via the download on the Patreon. The steps to install the module are provided in the [post itself.](https://www.patreon.com/posts/145060701)
 ### Accessing
-In order to access the Murder Board, you must enable it like any other module and then appearing on the main chat sidebar will appear a phone icon. 
+In order to access Who Dis?, you must enable it like any other module and then appearing on the main chat sidebar will appear a phone icon. 
  
-<img width="295" height="40" alt="Screenshot 2026-02-02 235304" src="https://github.com/user-attachments/assets/83925ae2-72af-4cef-9c48-a4294739ec8e" />
+<img width="377" height="174" alt="image" src="https://github.com/user-attachments/assets/fba06a47-3c76-431c-af5e-4ca371fef701" />
 
 After clicking this icon you will be able to fully access the interface.
 
