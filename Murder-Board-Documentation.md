@@ -6,7 +6,7 @@ Murder Board is a module used to heighten the immersion for investigation-type g
 <tr>
 <td width="40">⚠️</td>
 <td>
-<b>Keep in mind</b> that this module is only supported for Foundry V13+
+<b>Keep in mind</b> that this module is only supported for Foundry v13+
 </td>
 </tr>
 </table>
