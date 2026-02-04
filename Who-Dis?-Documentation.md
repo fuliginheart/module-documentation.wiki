@@ -6,7 +6,7 @@ Who Dis? is a module used to immersively message or call your players and allow 
 <tr>
 <td width="40">⚠️</td>
 <td>
-<b>Keep in mind</b> that this module is in Alpha and only supported for Foundry V13+
+<b>Keep in mind</b> that this module is in Alpha and only supported for Foundry v13+
 </td>
 </tr>
 </table>
